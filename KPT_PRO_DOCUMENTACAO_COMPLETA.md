@@ -1,13 +1,5 @@
 # Yuimer KPT Pro — documentação técnica do firmware e do hardware
 
-> **Nota interna (não publicar este bloco).** Documento único do projeto, de 18/12/2026. Ele junta e substitui, como referência,
-> `KPT_PRO_mapa_de_pinos.md`, os adendos 1 a 4, `KPT_PRO_catalogo_de_efeitos.md`, `KPT_PRO_formato_do_preset.md` e as partes
-> ainda válidas de `KPT_PRO_lumen_os_analise.md` (os arquivos antigos ficam guardados como histórico).
-> É a base da futura página no GitHub, no estilo do OpenMK300. Regras da publicação: só achados, documentação e ferramentas
-> próprias; nunca os binários da Yuimer nem o código deles decifrado; publicar só com ok explícito de Walter no momento.
-> Dois trechos ficaram fora por terem sido interrompidos por filtro de segurança e não devem ser retomados: o protocolo de
-> comandos do modo recovery por USB e os 22 bytes finais do preset.
-
 ---
 
 ## 1. Resumo
